@@ -5403,7 +5403,7 @@
     "id": "airport-beb",
     "iata": "BEB",
     "name": "Benbecula Airport",
-    "city": "Balivanich",
+    "city": "Balivanich, Eilean Siar",
     "country": "GB",
     "latitude": 57.481098,
     "longitude": -7.36278,
@@ -5433,7 +5433,7 @@
     "id": "airport-brr",
     "iata": "BRR",
     "name": "Barra Airport",
-    "city": "Eoligarry",
+    "city": "Eoligarry, Eilean Siar",
     "country": "GB",
     "latitude": 57.0228,
     "longitude": -7.44306,
@@ -21445,8 +21445,8 @@
     "name": "Maribor Edvard Rusjan Airport",
     "city": "Maribor",
     "country": "SI",
-    "latitude": 46.4799,
-    "longitude": 15.6861,
+    "latitude": 46.479861,
+    "longitude": 15.686131,
     "eventIds": []
   },
   {
@@ -24685,8 +24685,8 @@
     "name": "Treasure Cay Airport",
     "city": "Treasure Cay",
     "country": "BS",
-    "latitude": 26.745300293,
-    "longitude": -77.3912963867,
+    "latitude": 26.7453,
+    "longitude": -77.391296,
     "eventIds": []
   },
   {
@@ -24845,8 +24845,8 @@
     "name": "Stella Maris Airport",
     "city": "Stella Maris",
     "country": "BS",
-    "latitude": 23.582317,
-    "longitude": -75.268621,
+    "latitude": 23.58303,
+    "longitude": -75.268873,
     "eventIds": []
   },
   {
@@ -25095,8 +25095,8 @@
     "name": "Rurutu Airport",
     "city": "",
     "country": "PF",
-    "latitude": -22.434099197387695,
-    "longitude": -151.36099243164062,
+    "latitude": -22.433593,
+    "longitude": -151.36073,
     "eventIds": []
   },
   {
@@ -25105,8 +25105,8 @@
     "name": "Tubuai Airport",
     "city": "",
     "country": "PF",
-    "latitude": -23.365400314331055,
-    "longitude": -149.5240020751953,
+    "latitude": -23.3654,
+    "longitude": -149.524002,
     "eventIds": []
   },
   {
@@ -25155,8 +25155,8 @@
     "name": "Fakarava Airport",
     "city": "",
     "country": "PF",
-    "latitude": -16.054100036621094,
-    "longitude": -145.65699768066406,
+    "latitude": -16.054697,
+    "longitude": -145.657934,
     "eventIds": []
   },
   {
@@ -25165,8 +25165,8 @@
     "name": "Manihi Airport",
     "city": "",
     "country": "PF",
-    "latitude": -14.436800003051758,
-    "longitude": -146.07000732421875,
+    "latitude": -14.43536,
+    "longitude": -146.068433,
     "eventIds": []
   },
   {
@@ -25175,8 +25175,8 @@
     "name": "Totegegie Airport",
     "city": "",
     "country": "PF",
-    "latitude": -23.07990074157715,
-    "longitude": -134.88999938964844,
+    "latitude": -23.079901,
+    "longitude": -134.889999,
     "eventIds": []
   },
   {
@@ -25205,8 +25205,8 @@
     "name": "Takapoto Airport",
     "city": "",
     "country": "PF",
-    "latitude": -14.709500312805176,
-    "longitude": -145.24600219726562,
+    "latitude": -14.7095,
+    "longitude": -145.246002,
     "eventIds": []
   },
   {
@@ -25215,8 +25215,8 @@
     "name": "Arutua Airport",
     "city": "",
     "country": "PF",
-    "latitude": -15.248299598693848,
-    "longitude": -146.61700439453125,
+    "latitude": -15.2483,
+    "longitude": -146.617004,
     "eventIds": []
   },
   {
@@ -25225,8 +25225,8 @@
     "name": "Mataiva Airport",
     "city": "",
     "country": "PF",
-    "latitude": -14.8681001663208,
-    "longitude": -148.7169952392578,
+    "latitude": -14.872721,
+    "longitude": -148.713997,
     "eventIds": []
   },
   {
@@ -25235,8 +25235,8 @@
     "name": "Ahe Airport",
     "city": "Ahe Atoll",
     "country": "PF",
-    "latitude": -14.428099632263184,
-    "longitude": -146.2570037841797,
+    "latitude": -14.4281,
+    "longitude": -146.257004,
     "eventIds": []
   },
   {
@@ -25245,8 +25245,8 @@
     "name": "Takaroa Airport",
     "city": "",
     "country": "PF",
-    "latitude": -14.45580005645752,
-    "longitude": -145.02499389648438,
+    "latitude": -14.4558,
+    "longitude": -145.024994,
     "eventIds": []
   },
   {
@@ -25265,8 +25265,8 @@
     "name": "Hiva Oa-Atuona Airport",
     "city": "Hiva Oa Island",
     "country": "PF",
-    "latitude": -9.76879024506,
-    "longitude": -139.011001587,
+    "latitude": -9.765939,
+    "longitude": -139.009715,
     "eventIds": []
   },
   {
@@ -25275,8 +25275,8 @@
     "name": "Bora Bora Airport",
     "city": "Motu Mute",
     "country": "PF",
-    "latitude": -16.444400787353516,
-    "longitude": -151.75100708007812,
+    "latitude": -16.444401,
+    "longitude": -151.751007,
     "eventIds": []
   },
   {
@@ -25285,8 +25285,8 @@
     "name": "Rangiroa Airport",
     "city": "",
     "country": "PF",
-    "latitude": -14.954299926757812,
-    "longitude": -147.66099548339844,
+    "latitude": -14.9543,
+    "longitude": -147.660995,
     "eventIds": []
   },
   {
@@ -25325,8 +25325,8 @@
     "name": "Maupiti Airport",
     "city": "",
     "country": "PF",
-    "latitude": -16.42650032043457,
-    "longitude": -152.24400329589844,
+    "latitude": -16.4265,
+    "longitude": -152.244003,
     "eventIds": []
   },
   {
