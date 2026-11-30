@@ -810,6 +810,16 @@
     "eventIds": []
   },
   {
+    "id": "airport-het",
+    "iata": "HET",
+    "name": "Hohhot Shengle International Airport",
+    "city": "Hohhot",
+    "country": "CN",
+    "latitude": 40.479722,
+    "longitude": 111.573056,
+    "eventIds": []
+  },
+  {
     "id": "airport-zat",
     "iata": "ZAT",
     "name": "Zhaotong Zhaoyang Airport",
@@ -5063,7 +5073,7 @@
     "id": "airport-nqy",
     "iata": "NQY",
     "name": "Cornwall Airport Newquay",
-    "city": "Newquay",
+    "city": "Newquay, Cornwall",
     "country": "GB",
     "latitude": 50.440601,
     "longitude": -4.99541,
@@ -12662,7 +12672,7 @@
   {
     "id": "airport-cos",
     "iata": "COS",
-    "name": "City of Colorado Springs Municipal Airport",
+    "name": "Colorado Springs Airport",
     "city": "Colorado Springs",
     "country": "US",
     "latitude": 38.805801,
@@ -21635,8 +21645,8 @@
     "name": "Innsbruck Airport",
     "city": "Innsbruck",
     "country": "AT",
-    "latitude": 47.260201,
-    "longitude": 11.344,
+    "latitude": 47.260278,
+    "longitude": 11.343889,
     "eventIds": []
   },
   {
@@ -34935,8 +34945,8 @@
     "name": "Cyril E. King Airport",
     "city": "Charlotte Amalie",
     "country": "VI",
-    "latitude": 18.337091,
-    "longitude": -64.977251,
+    "latitude": 18.337243,
+    "longitude": -64.973349,
     "eventIds": []
   },
   {
@@ -43367,16 +43377,6 @@
     "country": "CN",
     "latitude": 36.524824,
     "longitude": 114.424126,
-    "eventIds": []
-  },
-  {
-    "id": "airport-het",
-    "iata": "HET",
-    "name": "Hohhot Baita International Airport",
-    "city": "Hohhot",
-    "country": "CN",
-    "latitude": 40.849658,
-    "longitude": 111.824598,
     "eventIds": []
   },
   {
